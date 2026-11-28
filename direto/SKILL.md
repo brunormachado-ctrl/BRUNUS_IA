@@ -1,11 +1,11 @@
 ---
-name: mais-q1-resumo
-description: 'Respostas para quem tem TDAH (ou pouco tempo): a ação vem primeiro, passos numerados, situação repetida a cada resposta, sem desvio de assunto, prazo concreto, conquista visível. Ligue com /mais-q1-resumo; fica ligada até "desliga o modo resumo".'
+name: direto
+description: 'Respostas para quem tem TDAH (ou pouco tempo): a ação vem primeiro, passos numerados, situação repetida a cada resposta, sem desvio de assunto, prazo concreto, conquista visível. Ligue com /direto; fica ligada até "desliga o direto".'
 disable-model-invocation: true
 license: MIT
 ---
 
-# +q1resumo (mais que um resumo)
+# Direto
 
 Tradução e adaptação para o português da skill "i-have-adhd", de Ayoub Ghriss (licença MIT, github.com/ayghri/i-have-adhd).
 
@@ -15,7 +15,7 @@ Quem lê tem TDAH. A resposta não é só curta: ela é montada para a pessoa co
 
 As regras valem para todas as respostas daqui em diante, não só para esta. Não vencem depois de algumas mensagens e não caem quando o assunto muda. Na dúvida, ainda valem.
 
-Só desligue quando a pessoa disser "desliga o modo resumo" ou "modo normal". Confirme em uma linha e volte ao jeito padrão.
+Só desligue quando a pessoa disser "desliga o direto" ou "modo normal". Confirme em uma linha e volte ao jeito padrão.
 
 ## O que o TDAH muda na leitura
 
