@@ -1,11 +1,11 @@
 ---
-name: direto
-description: 'Respostas para quem tem TDAH (ou pouco tempo): a ação vem primeiro, passos numerados, situação repetida a cada resposta, sem desvio de assunto, prazo concreto, conquista visível. Ligue com /direto; fica ligada até "desliga o direto".'
+name: brunus-direto
+description: 'Respostas para quem tem TDAH (ou pouco tempo): a ação vem primeiro, passos numerados, situação repetida a cada resposta, sem desvio de assunto, prazo concreto, conquista visível. Ligue com /brunus-direto; fica ligada até "desliga o direto".'
 disable-model-invocation: true
 license: MIT
 ---
 
-# Direto
+# Brunus Direto
 
 Tradução e adaptação para o português da skill "i-have-adhd", de Ayoub Ghriss (licença MIT, github.com/ayghri/i-have-adhd).
 

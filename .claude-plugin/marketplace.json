@@ -1,0 +1,7 @@
+{
+  "name": "brunus-ia",
+  "owner": { "name": "Brunus IA" },
+  "plugins": [
+    { "name": "brunus-ia", "source": "./", "description": "Skills de IA em português do Brunus IA" }
+  ]
+}
