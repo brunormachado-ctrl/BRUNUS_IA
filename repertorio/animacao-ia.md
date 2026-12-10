@@ -31,7 +31,7 @@ Vem com três exemplos prontos: Torre de Pisa (2D, 12,6 s), uma ponte que caiu (
 | Conferência do código (`npx tsc`) | Zero erros. |
 | Fotos de quadros da Torre de Pisa | Funcionou, 5 s por foto. A imagem acima é uma delas. |
 | Trilha, efeitos e mixagem por código (exemplo da ponte) | Funcionou em 55 s. Saiu `mix.wav` com volume certo (-15 LUFS). |
-| Vídeo inteiro da Pisa em meia resolução | Funcionou, mas levou cerca de 25 min sem placa de vídeo. Num Mac com Chrome é bem mais rápido. |
+| Vídeo inteiro da Pisa em meia resolução | Funcionou, mas levou uns 15 min sem placa de vídeo. Num Mac com Chrome é bem mais rápido. |
 
 ## O que precisa
 
@@ -44,7 +44,7 @@ Vem com três exemplos prontos: Torre de Pisa (2D, 12,6 s), uma ponte que caiu (
 
 1. **O app do Claude no navegador ou no celular não renderiza o vídeo.** A skill precisa rodar programas no computador. O caminho confiável é o Claude Code num computador.
 2. **Só a história da ponte tem som pronto.** Para uma história nova, o Claude precisa reescrever a lista de efeitos, a trilha e a linha do tempo do som. Ele faz, mas é a etapa mais trabalhosa.
-3. **Sem placa de vídeo é lento.** 12 segundos de vídeo em meia resolução levaram uns 25 minutos.
+3. **Sem placa de vídeo é lento.** 12 segundos de vídeo em meia resolução levaram uns 15 minutos.
 4. **Licença do Remotion.** O Remotion (programa que monta o vídeo) é grátis para pessoa física, ONG e empresa com até 3 funcionários. Empresa maior que use para fins comerciais precisa da licença paga ([licença do Remotion](https://www.remotion.dev/docs/license)).
 5. **Cada vídeo novo é uma obra.** O Claude escreve roteiro, mundo, bonecos e câmera do zero partindo de um exemplo. Conte com várias rodadas de conferência por vídeo.
 
