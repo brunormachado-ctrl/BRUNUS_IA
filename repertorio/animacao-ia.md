@@ -46,7 +46,8 @@ Vem com três exemplos prontos: Torre de Pisa (2D, 12,6 s), uma ponte que caiu (
 2. **Só a história da ponte tem som pronto.** Para uma história nova, o Claude precisa reescrever a lista de efeitos, a trilha e a linha do tempo do som. Ele faz, mas é a etapa mais trabalhosa.
 3. **Sem placa de vídeo é lento.** 12 segundos de vídeo em meia resolução levaram uns 15 minutos.
 4. **Licença do Remotion.** O Remotion (programa que monta o vídeo) é grátis para pessoa física, ONG e empresa com até 3 funcionários. Empresa maior que use para fins comerciais precisa da licença paga ([licença do Remotion](https://www.remotion.dev/docs/license)).
-5. **Cada vídeo novo é uma obra.** O Claude escreve roteiro, mundo, bonecos e câmera do zero partindo de um exemplo. Conte com várias rodadas de conferência por vídeo.
+5. **Render em paralelo faz o vídeo piscar.** O primeiro teste, feito com 4 abas ao mesmo tempo, saiu alternando claro e escuro. Com `--concurrency 1` sai certo (já está na skill). A ferramenta `conferir_video.py` acusa o problema como "POPS".
+6. **Cada vídeo novo é uma obra.** O Claude escreve roteiro, mundo, bonecos e câmera do zero partindo de um exemplo. Conte com várias rodadas de conferência por vídeo.
 
 ## Como instalar
 

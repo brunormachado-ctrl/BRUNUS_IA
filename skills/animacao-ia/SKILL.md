@@ -117,6 +117,7 @@ Copie o exemplo de partida para `src/videos/<nome>/`, renomeie a composição e 
 ### 10. Render final
 - Mac: `TMPDIR=<pasta com espaço> npx remotion render src/index.ts <Composição> out/<nome>/video.mp4 --codec h264 --crf 16 --scale 1.3333 --gl=angle --browser-executable "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`.
 - Linux sem GPU: troque por `--gl=swangle` e o caminho do Chrome. É bem mais lento.
+- **Sempre com `--concurrency 1`** no comando de render. Com várias abas renderizando ao mesmo tempo, algumas abas saem com brilho diferente e o vídeo fica piscando (conferido em 10/12/2026). É mais lento, mas sai certo.
 - O Remotion grava uma faixa de áudio muda. Junte o som assim:
   `ffmpeg -i out/<nome>/video.mp4 -i som/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 256k -shortest out/<nome>/final.mp4`.
 
@@ -128,6 +129,7 @@ Copie o exemplo de partida para `src/videos/<nome>/`, renomeie a composição e 
 
 ## Consertos já conhecidos
 
+- **Vídeo piscando (claro e escuro alternando).** Foi renderizado em paralelo. Refaça com `--concurrency 1`. Para conferir, a ferramenta `conferir_video.py` acusa os saltos de brilho.
 - **Vídeo todo branco, só com o céu.** Com React 19 e @react-three/fiber 9, o `<EffectComposer>` do `@react-three/postprocessing` 3.x não desenha nada. Para diagnosticar: um cubo vermelho sem efeitos aparece, e a cena aparece com `--props='{"nopost":true}'`. O conserto já está nos exemplos: criar à mão `new EffectComposer(gl, { multisampling: 4, frameBufferType: HalfFloatType })` com `RenderPass` e as passadas de contorno, lente, bloom e cor, renderizar em `useFrame(..., 1)` e usar `alpha: false` no `gl` do `ThreeCanvas`.
 - **Bonecos sumindo.** Andar com a câmera em direção a um ponto distante faz ela passar pelos bonecos da frente. Nas esperas, aproxime com zoom de lente (mexendo no `fov`; veja `dolly()` na Pisa) e deixe a câmera e a multidão mais para trás.
 - **Inclinação que não aparece.** Uma inclinação real pequena (a da torre é ~4°) some no vídeo. Exagere como desenho animado faz (na Pisa: 4,8° no toco, 7° pronta).
