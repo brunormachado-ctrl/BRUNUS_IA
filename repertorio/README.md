@@ -10,6 +10,7 @@ Só entra o que foi testado. O que não funciona fica registrado com o motivo, p
 | Data | Novidade | Funciona? | Ficha | Skill |
 |---|---|---|---|---|
 | 10/12/2026 | Animação IA: shorts animados com história real, feitos por código | Sim, com ressalvas | [animacao-ia.md](animacao-ia.md) | [`skills/animacao-ia`](../skills/animacao-ia) |
+| 10/12/2026 | Autonomia total: a IA decide e faz sem pedir autorização | Sim, junto com o modo Auto | [autonomia-total.md](autonomia-total.md) | [`skills/autonomia-total`](../skills/autonomia-total) |
 
 ## Como montar uma ficha nova
 

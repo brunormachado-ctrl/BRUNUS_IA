@@ -6,6 +6,7 @@ Skills de IA em português, para qualquer pessoa usar.
 
 - **brunus-direto**: a IA responde com a ação primeiro, sem enrolação, e fecha toda resposta com o seu pedido principal, se ele acabou e 3 sugestões. Feita para quem tem TDAH ou pouco tempo. Adaptada da "i-have-adhd" de Ayoub Ghriss (MIT).
 - **animacao-ia**: faz shorts animados verticais que contam uma história real com virada, em 2D ou 3D, com narração, efeitos e música feitos por código. Precisa de computador com Node, ffmpeg, Chrome e Python. Do projeto Animated 2D/3D, de Mr omi e Davi Xavier (MIT). Ficha com teste e limites em [`repertorio/animacao-ia.md`](repertorio/animacao-ia.md).
+- **autonomia-total**: liberação total para a IA decidir e fazer sem pedir autorização, gravando a autorização em 3 lugares e o motivo de cada escolha. Passo a passo do modo Auto e do Bypass em [`repertorio/autonomia-total.md`](repertorio/autonomia-total.md).
 
 ## Repertório de atualizações de IA
 
@@ -26,7 +27,7 @@ Novidades de IA que testamos e que valem a pena, cada uma com uma ficha: o que �
 npx skills add brunormachado-ctrl/BRUNUS_IA
 ```
 
-Depois é só digitar `/brunus-direto` para ligar, ou `/animacao-ia` seguido da história. Para desligar, diga "desliga o direto".
+Depois é só digitar `/brunus-direto` para ligar, `/animacao-ia` seguido da história, ou `/autonomia-total` para a IA trabalhar sem pedir autorização. Para desligar, diga "desliga o direto".
 
 ## Seu jeito pessoal
 
