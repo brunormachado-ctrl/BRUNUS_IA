@@ -10,6 +10,7 @@ Skills de IA em português, para qualquer pessoa usar.
 - **obra**: o começo padrão de toda obra de programação: brainstorm, confere o que já existe, protótipo clicável, espera o "pode", executa com testes, prova clicando, revisa e entrega.
 - **tela**: obra só de desenho e layout: três esboços, protótipo clicável, crítica de design e a tela pronta fiel ao protótipo.
 - **conserto**: conserto de erro: acha a causa e de onde ela nasceu, conserta o mínimo e prova que o erro sumiu e que nada mais quebrou.
+- **maestro**: monta e rege uma equipe de agentes depois do "pode" da obra: um constrói, e testador, segurança, caçador de erro, clicador, alinhamento e costura conferem em paralelo; só entrega com tudo provado.
 - **dinheiro**: obra que mexe em dinheiro (preço, desconto, juros, parcela, frete, pagamento), com cuidado redobrado nas contas.
 - **multicam**, **kinetic-multicam** e **cine-multicam-capcut**: transformam um vídeo de uma câmera só em edição com vários ângulos, gerando o prompt para a IA de vídeo.
 
